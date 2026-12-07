@@ -2,6 +2,13 @@
   "required": true,
   "package": "ru.handshader.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": ["HeldItemRendererMixin"],
-  "injectors": { "defaultRequire": 1 }
+  "client": [
+    "HeldItemRendererMixin",
+    "ItemRenderStateAccessor",
+    "LayerRenderStateAccessor",
+    "RenderLayerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
